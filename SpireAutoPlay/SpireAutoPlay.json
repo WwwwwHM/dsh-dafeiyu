@@ -1,0 +1,12 @@
+{
+  "id": "SpireAutoPlay",
+  "name": "尖塔全自动爬塔",
+  "author": "dsh",
+  "description": "全自动替你玩《杀戮尖塔 2》：自动开局或继续存档、走图、战斗出牌、喝药水、选牌奖励、休息处、事件、商店、宝箱与卡牌选择，一局结束自动下一局。按 F8 暂停/继续；本地启发式决策，无需联网或 API Key。",
+  "version": "v1.0.0",
+  "min_game_version": "0.111.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}

@@ -1,0 +1,22 @@
+# .NET / Godot build artifacts
+.godot/
+bin/
+obj/
+*.user
+mono_crash.*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Local preview / temp files
+.preview_*
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime data (contains local configs / API keys / screenshots)
+data/

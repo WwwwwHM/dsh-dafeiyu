@@ -1,0 +1,12 @@
+{
+  "id": "Dafeiyu",
+  "name": "大肥鱼 · 自动爬塔",
+  "author": "dsh-dafeiyu",
+  "description": "养一条会自己玩《杀戮尖塔2》的大肥鱼：蓝毛小女仆形象，自动决策出牌、选牌、走图、闯关、成长，带本地鱼缸面板与投喂互动。",
+  "version": "v0.2.0",
+  "min_game_version": "0.111.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}

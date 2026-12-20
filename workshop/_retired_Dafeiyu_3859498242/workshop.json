@@ -1,0 +1,9 @@
+{
+  "title": "大肥鱼 · 自动爬塔",
+  "description": "",
+  "visibility": "public",
+  "changeNote": "首次发布 v0.2.0：会自己玩《杀戮尖塔 2》的爬塔鱼脑，自动开局/走图/出牌/选牌/事件/商店/休息处，一局结束自动下一局，按 F8 可随时暂停或继续。",
+  "tags": ["Utility"],
+  "dependencies": [],
+  "contentDescriptors": []
+}

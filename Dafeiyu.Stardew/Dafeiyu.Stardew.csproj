@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Dafeiyu.Stardew</AssemblyName>
+    <RootNamespace>Dafeiyu.Stardew</RootNamespace>
+    <EnableHarmony>true</EnableHarmony>
+    <Version>0.1.0</Version>
+    <!-- 本机星露谷安装目录（可用环境变量 GamePath 覆盖） -->
+    <GamePath Condition="'$(GamePath)' == ''">F:\SteamLibrary\steamapps\common\Stardew Valley</GamePath>
+    <ModFolderName>Dafeiyu.Stardew</ModFolderName>
+    <EnableModDeploy>true</EnableModDeploy>
+    <EnableModZip>false</EnableModZip>
+    <NoWarn>$(NoWarn);CS8618;CS8602;CS8600;CS8604;CS8625</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.1.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 自定义农夫外观素材（FishLookAssets 通过 helper.ModContent 加载） -->
+    <Content Include="assets\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

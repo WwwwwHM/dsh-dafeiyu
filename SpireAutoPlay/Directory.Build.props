@@ -1,0 +1,6 @@
+<Project>
+    <PropertyGroup>
+        <!-- Slay the Spire 2 local install (this machine) -->
+        <Sts2Path>F:/SteamLibrary/steamapps/common/Slay the Spire 2</Sts2Path>
+    </PropertyGroup>
+</Project>

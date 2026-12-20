@@ -1,0 +1,10 @@
+{
+  "Name": "大肥鱼 · 星露谷小农夫",
+  "Author": "dsh-dafeiyu",
+  "Version": "0.1.0",
+  "Description": "让大肥鱼自动在星露谷种田：自动读档、浇水、收获、补种、买种子、清理杂物、砍树采集、照顾动物、出货、睡觉进入下一天，并把农场实况写入鱼缸面板。",
+  "UniqueID": "Dafeiyu.Stardew",
+  "EntryDll": "Dafeiyu.Stardew.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
