@@ -1,0 +1,13 @@
+蓝毛小女仆素材来源 / Attribution
+================================
+
+本目录中的动画（*.webm）与静态立绘/头像（maid.png、avatar.png）来自：
+
+  dsh-pet v0.4.14
+  https://github.com/PC2005-cloud/dsh-pet
+  Copyright (c) 2026 PC2005-cloud
+  MIT License
+
+原始文件位于本机 dsh-pet 安装目录的 assets/webm/ 与 assets/main-character.png。
+文件名已重命名以便在网页中使用；立绘经过裁切、去白底和缩放处理。
+可使用 scripts/sync_maid_assets.py 重新同步素材。
